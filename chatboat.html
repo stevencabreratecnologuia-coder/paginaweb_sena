@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ChatBot Progress ICFES</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background: linear-gradient(#6db3f2,#1e69de);
+}
+
+.chat-container{
+    width:600px;
+    height:600px;
+    background:white;
+    margin:60px auto;
+    border-radius:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.chat-header{
+    background:#1e69de;
+    color:white;
+    padding:15px;
+    font-size:20px;
+    border-radius:15px 15px 0 0;
+}
+
+.chat-box{
+    flex:1;
+    padding:15px;
+    overflow-y:auto;
+}
+
+.message-user{
+    background:#1e69de;
+    color:white;
+    padding:10px;
+    border-radius:10px;
+    margin:8px;
+    width:fit-content;
+    margin-left:auto;
+}
+
+.message-bot{
+    background:#e4e4e4;
+    padding:10px;
+    border-radius:10px;
+    margin:8px;
+    width:fit-content;
+}
+
+.chat-input{
+    display:flex;
+    padding:10px;
+    border-top:1px solid #ccc;
+}
+
+.chat-input input{
+    flex:1;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.chat-input button{
+    background:#1e69de;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    margin-left:10px;
+    border-radius:8px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="chat-container">
+
+<div class="chat-header">
+🤖 ChatBot Progress ICFES
+</div>
+
+<div class="chat-box">
+
+<div class="message-bot">
+Hola 👋 soy tu asistente de estudio. ¿En qué tema del ICFES necesitas ayuda?
+</div>
+
+<div class="message-user">
+Necesito ayuda con matemáticas
+</div>
+
+<div class="message-bot">
+Claro. ¿Qué tema? Álgebra, geometría o probabilidad.
+</div>
+
+</div>
+
+<div class="chat-input">
+<input type="text" placeholder="Escribe tu pregunta...">
+<button>Enviar</button>
+</div>
+
+</div>
+
+</body>
+</html>
